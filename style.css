@@ -79,6 +79,8 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font
 .social-google:hover { background: #282a2c; color: #e3e3e3; }
 .social-github { background: #24292f; color: #f0f6fc; border: 1px solid #6e7681; }
 .social-github:hover { background: #32383f; color: #f0f6fc; }
+.social-linkedin { background: #0a66c2; color: #fff; border: 1px solid #0a66c2; }
+.social-linkedin:hover { background: #004182; color: #fff; }
 .contact { display: flex; flex-wrap: wrap; gap: 24px; margin-right: auto; }
 footer {
   padding: 20px 56px; border-top: 1px solid oklch(0.27 0.02 300);

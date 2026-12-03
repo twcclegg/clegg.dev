@@ -63,6 +63,10 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font
 .btn { padding: 11px 22px; border-radius: 10px; font-size: 14px; }
 .btn-primary { background: oklch(0.74 0.19 300); color: oklch(0.13 0.02 300); font-weight: 600; }
 .btn-outline { border: 1px solid oklch(0.45 0.04 300); font-weight: 500; }
+.cam-frame {
+  display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid oklch(0.34 0.03 300);
+  border-radius: 12px; background: oklch(0.11 0.01 300);
+}
 footer {
   padding: 20px 56px; border-top: 1px solid oklch(0.27 0.02 300);
   display: flex; justify-content: flex-end;

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; frame-src https://prusa.clegg.dev; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Printer cam &middot; Thomas Clegg</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="identity">
+      <div>
+        <div class="name"><a href="/">Thomas Clegg</a></div>
+        <div class="role">Printer cam</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="featured-wrap">
+    <div class="eyebrow">Live view</div>
+    <iframe class="cam-frame" src="https://prusa.clegg.dev/stream.html" title="Printer camera" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p class="demo-note">Not seeing the stream? <a href="https://prusa.clegg.dev/oauth2/start?rd=https%3A%2F%2Fclegg.dev%2Fcam">Sign in with Google or GitHub</a>.</p>
+  </div>
+
+  <footer><a href="/privacy">Privacy Policy</a></footer>
+</div>
+</body>
+</html>

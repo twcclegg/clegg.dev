@@ -75,10 +75,10 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font
   text-decoration: none; white-space: nowrap;
 }
 .social-icon { width: 18px; height: 18px; flex-shrink: 0; }
-.social-google { background: #fff; color: #1f1f1f; border: 1px solid #747775; }
-.social-google:hover { background: #f2f2f2; color: #1f1f1f; }
-.social-github { background: #24292f; color: #fff; border: 1px solid #6e7681; }
-.social-github:hover { background: #32383f; color: #fff; }
+.social-google { background: #131314; color: #e3e3e3; border: 1px solid #8e918f; }
+.social-google:hover { background: #282a2c; color: #e3e3e3; }
+.social-github { background: #24292f; color: #f0f6fc; border: 1px solid #6e7681; }
+.social-github:hover { background: #32383f; color: #f0f6fc; }
 footer {
   padding: 20px 56px; border-top: 1px solid oklch(0.27 0.02 300);
   display: flex; justify-content: flex-end;

@@ -68,13 +68,12 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font
   border-radius: 12px; background: oklch(0.11 0.01 300);
 }
 .header-actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-.signin { display: flex; gap: 10px; flex-wrap: wrap; }
-.signin { display: flex; flex-direction: column; gap: 10px; width: 260px; max-width: 100%; }
+.signin { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.signin-label { font-size: 14px; color: oklch(0.70 0.02 300); margin-right: 2px; }
 .social-btn {
-  display: flex; align-items: center; justify-content: flex-start; gap: 12px; width: 100%;
-  height: 44px; padding: 0 16px; border-radius: 8px; background: #000; color: #fff;
-  border: 1px solid #3a3a3a; font-family: system-ui, 'IBM Plex Sans', sans-serif; font-size: 15px; font-weight: 500;
-  text-decoration: none; white-space: nowrap;
+  display: flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 8px; background: #000; color: #fff;
+  border: 1px solid #3a3a3a; text-decoration: none;
 }
 .social-btn:hover { background: #161616; border-color: #5a5a5a; color: #fff; }
 .social-btn:focus-visible { outline: 2px solid #c9b3ff; outline-offset: 2px; }

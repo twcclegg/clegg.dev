@@ -78,6 +78,7 @@ h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font
 .social-btn:hover { background: #161616; border-color: #5a5a5a; color: #fff; }
 .social-btn:focus-visible { outline: 2px solid #c9b3ff; outline-offset: 2px; }
 .social-icon { width: 20px; height: 20px; flex-shrink: 0; fill: currentColor; }
+.social-passkey .social-icon { fill: none; } /* outline icon: stroke only */
 footer {
   padding: 20px 56px; border-top: 1px solid oklch(0.27 0.02 300);
   display: flex; justify-content: flex-end;
